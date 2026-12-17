@@ -1,0 +1,61 @@
+{
+  "name": "ai-social-media-dashboard",
+  "version": "1.0.0",
+  "description": "AI-powered social media management and Reels automation dashboard",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "seed": "ts-node --transpile-only prisma/seed.ts"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.24.0",
+    "@radix-ui/react-accordion": "^1.1.2",
+    "@radix-ui/react-badge": "^1.0.4",
+    "@radix-ui/react-button": "^1.0.8",
+    "@radix-ui/react-checkbox": "^1.1.1",
+    "@radix-ui/react-dialog": "^1.0.6",
+    "@radix-ui/react-dropdown-menu": "^2.0.5",
+    "@radix-ui/react-label": "^2.0.7",
+    "@radix-ui/react-popover": "^1.1.2",
+    "@radix-ui/react-radio-group": "^1.2.1",
+    "@radix-ui/react-select": "^2.2.0",
+    "@radix-ui/react-switch": "^1.0.4",
+    "@radix-ui/react-tabs": "^1.0.6",
+    "@radix-ui/react-slot": "^1.0.2",
+    "class-variance-authority": "^2.2.6",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.445.0",
+    "next": "15.4.2",
+    "next-auth": "^5.0.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "tailwind-merge": "^2.3.0",
+    "tailwindcss-animate": "^0.1.6"
+  },
+  "devDependencies": {
+    "@types/css": "^3.0.0",
+    "@types/node": "^22.15.31",
+    "@typescript-eslint/eslint-plugin": "^84.0.0",
+    "@typescript-eslint/parser": "^84.0.0",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^9.31.0",
+    "eslint-config-next": "15.4.2",
+    "postcss": "^8.4.41",
+    "prisma": "^5.24.0",
+    "tailwindcss": "^3.4.31",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.2"
+  },
+  "keywords": [
+    "ai",
+    "social-media",
+    "reels",
+    "automation",
+    "dashboard"
+  ],
+  "author": "AI Social Media Team",
+  "license": "MIT"
+}
